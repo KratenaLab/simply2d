@@ -1,0 +1,3 @@
+{"_what": "released model: 13C-initialised 256/5 trunk fully fine-tuned on this nucleus (no 13C replay); --head_init = the si29_probe checkpoint",
+ "mode": "finetune", "z": 14, "lam": 1.0, "epochs": 100, "patience": 20, "batch": 64, "lr_trunk": 1e-4, "warmup": 500,
+ "lr_head": 3e-4, "wd": 1e-4, "seed": 1, "max_nodes": 128, "scratch": 0}

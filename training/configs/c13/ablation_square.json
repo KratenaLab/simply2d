@@ -1,0 +1,29 @@
+{
+ "run": "ablation_square",
+ "description": "only records with as many lines as environments",
+ "si": "Tables S5.1-S5.4",
+ "store": "store_round0_s90",
+ "set_supervision": "setsup_r0.npz",
+ "args": {
+  "val_batch": 192,
+  "lr": 0.0003,
+  "lr_schedule": "cosine",
+  "val_sample": 100000,
+  "patience": 15,
+  "model_seed": 1,
+  "max_nodes": 128,
+  "tau": 1.0,
+  "arch": "pagtn",
+  "hid": 256,
+  "depth": 5,
+  "heads": 5,
+  "pred_hid": 512,
+  "batch": 192,
+  "epochs": 60,
+  "lam": 1.0,
+  "set_loss": "sinkhorn",
+  "solvent": 1,
+  "kinds": "square",
+  "assigned_weight": 1
+ }
+}

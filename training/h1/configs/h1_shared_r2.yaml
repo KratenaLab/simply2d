@@ -1,0 +1,25 @@
+# S7.2 / Table S7.2 "shared 13C trunk with replay, round 2" (store built from the labels of relabel_1h.py with h1_shared_r1)
+trunk: ${MODELS}/simply2d_13c_round2.pt
+c13_store: ${STORES}/c13_round2
+c13_setsup: setsup_r2.npz
+c13_val: 10000
+c13_batch: 128
+lam_c13: 1.0
+mode: joint
+z: 1
+max_nodes: 128
+wd: 1.0e-4
+seed: 1
+w_het: 1.0
+store: ${STORES}/h1_round2_shared
+replay: 1
+c13_eval: 0
+scratch: 0
+lam: 1.0
+batch: 128
+epochs: 10
+patience: 3
+warmup: 500
+head_warm_steps: 2000
+lr_head: 3.0e-4
+lr_trunk: 1.0e-5

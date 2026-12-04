@@ -1,0 +1,3 @@
+{"_what": "frozen-trunk probe on the 13C GraphGPS 256/5 trunk; its head warm-starts f19_finetune",
+ "mode": "probe", "z": 9, "lam": 1.0, "epochs": 300, "patience": 40, "batch": 64, "lr_head": 3e-4, "wd": 1e-4,
+ "seed": 1, "max_nodes": 128}

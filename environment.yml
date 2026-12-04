@@ -1,0 +1,19 @@
+name: simply2d
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy=2.4.4
+  - pandas=2.3.3
+  - scipy=1.18.1
+  - pyarrow=25.0.1
+  - rdkit=2026.03.5        # the features depend on RDKit's CIP labeller and canonical ranks: keep this version
+  - pyyaml=6.0.3
+  - pillow=12.3.0          # paper/figures/fig6.py
+  - molmass=2026.1.8       # curation/si_reading
+  - pymupdf=1.27.2.3       # curation/si_reading, curation/reader_tools
+  - pip
+  - pip:
+      - torch==2.11.0      # CUDA 12.8 build used for training and prediction (--index-url https://download.pytorch.org/whl/cu128)
+# The competitor runners in benchmarks/competitors use each competitor's own environment (see its README).
+# OPSIN (curation/si_reading/opsin.py) is a Java jar the user downloads; pass it with --jar or OPSIN_JAR.

@@ -1,0 +1,26 @@
+# S7.2 / Table S7.2 "dedicated, round 1"; Table S7.3 "from scratch, 60 epochs". Random weights with the Simply2D
+# dimensions (the trunk checkpoint gives only its dims); no 13C replay
+trunk: ${MODELS}/simply2d_13c_round2.pt
+c13_store: ${STORES}/c13_round2
+c13_setsup: setsup_r2.npz
+c13_val: 10000
+c13_batch: 128
+lam_c13: 1.0
+mode: joint
+z: 1
+max_nodes: 128
+wd: 1.0e-4
+seed: 1
+w_het: 1.0
+store: ${STORES}/h1_round1
+replay: 0
+c13_eval: 0
+scratch: 1
+lam: 1.0
+batch: 192
+epochs: 60
+patience: 10
+warmup: 3000
+head_warm_steps: 0
+lr_head: 1.0e-4
+lr_trunk: 1.0e-4

@@ -1,0 +1,30 @@
+{
+ "run": "scaling_curated_f16_s2",
+ "description": "data scaling: 1/16 of the literature data (curated), split seed 2",
+ "si": "Table S5.3",
+ "store": "store_round0_s90",
+ "set_supervision": "setsup_r0.npz",
+ "args": {
+  "val_batch": 192,
+  "lr": 0.0003,
+  "lr_schedule": "cosine",
+  "val_sample": 100000,
+  "patience": 15,
+  "model_seed": 1,
+  "max_nodes": 128,
+  "tau": 1.0,
+  "arch": "pagtn",
+  "hid": 256,
+  "depth": 5,
+  "heads": 5,
+  "pred_hid": 512,
+  "batch": 192,
+  "epochs": 60,
+  "lam": 1.0,
+  "set_loss": "sinkhorn",
+  "solvent": 1,
+  "kinds": "all",
+  "assigned_weight": 1,
+  "split_file": "split_scale_f16_s2.npy"
+ }
+}

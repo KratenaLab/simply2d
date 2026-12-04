@@ -1,0 +1,5 @@
+{"_what": "the 13C GraphGPS 256/5 trunk every heteronucleus model starts from: training/train_c13_gps_het.py on the round-2 gated 13C store (98/1/1 split, round-2 set supervision), i.e. the Simply2D recipe at 256 hidden / 5 layers. Pass each key as --key value, plus --store <round-2 store> --out <trunk.pt>.",
+ "setsup": "setsup_r2.npz", "arch": "graphgps", "hid": 256, "depth": 5, "heads": 8, "pred_hid": 512,
+ "batch": 192, "val_batch": 192, "epochs": 60, "lr": 3e-4, "lr_schedule": "cosine", "val_sample": 100000,
+ "patience": 15, "model_seed": 1, "max_nodes": 128, "assigned_weight": 1, "lam": 1.0, "set_loss": "sinkhorn",
+ "tau": 1.0, "solvent": 1}
