@@ -48,8 +48,9 @@ and every benchmark number is computed from their saved predictions.
 
 ## Licence
 
-Everything released with the paper (code, NMRexp-C and the patch lists, benchmark sets, predictions and model weights)
-is under the MIT licence (`LICENSE`). Upstream sources keep their own terms and are credited: NMRexp (CC BY 4.0,
+The code in this repository is under the MIT licence (`LICENSE`). The data record released with the paper
+(NMRexp-C and the patch lists, benchmark sets, predictions and model weights) is under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0). Upstream sources keep their own terms and are credited: NMRexp (CC BY 4.0,
 Zenodo 10.5281/zenodo.17296666), from which NMRexp-C is derived, and Ilm-NMR-P31 (Hack et al., J. Cheminf. 2023;
 BSD-3-Clause), contained in the 31P corpus. Third-party sets that may not be redistributed ship as keys plus a rebuild
 script.
