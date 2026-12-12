@@ -2,8 +2,8 @@
 
 Code of the paper *Simply2D* (2D graph models for 13C, 1H, 19F, 31P, 11B and 29Si NMR shift prediction, trained on
 NMRexp-C, a curated version of the NMRexp corpus). The data record (corpora, patch lists, benchmark sets, per-compound
-predictions of every model, checkpoints) is archived separately; paths below refer to its folders as `data/...` and
-`models/...`.
+predictions of every model, checkpoints) is archived at TU Wien Research Data, [doi:10.48436/3grjr-bv496](https://doi.org/10.48436/3grjr-bv496); paths below refer to its folders
+as `data/...` and `models/...`.
 
 ## Layout
 
@@ -16,6 +16,12 @@ predictions of every model, checkpoints) is archived separately; paths below ref
 | `paper/tables/` | SI tables computed from the benchmark outputs (ablations, coverage, halogen and isocyanide carbons, NP400 classes, OL500 composition) | S3, S5, S6 |
 
 Every number in the SI that a script produces is cited there as `[folder\file.py]`.
+
+## Data and models
+
+Download the archives of the data record ([doi:10.48436/3grjr-bv496](https://doi.org/10.48436/3grjr-bv496)) and unpack them into the repository root:
+`simply2d_data.zip` gives `data/`, the four `simply2d_models_*.zip` give `models/`. `SHA256SUMS.txt` in the record lists
+the checksum of every archive and every unpacked file.
 
 ## Install
 
@@ -49,7 +55,7 @@ and every benchmark number is computed from their saved predictions.
 ## Licence
 
 The code in this repository is under the MIT licence (`LICENSE`). The data record released with the paper
-(NMRexp-C and the patch lists, benchmark sets, predictions and model weights) is under the Creative Commons
+([doi:10.48436/3grjr-bv496](https://doi.org/10.48436/3grjr-bv496): NMRexp-C and the patch lists, benchmark sets, predictions and model weights) is under the Creative Commons
 Attribution 4.0 International licence (CC BY 4.0). Upstream sources keep their own terms and are credited: NMRexp (CC BY 4.0,
 Zenodo 10.5281/zenodo.17296666), from which NMRexp-C is derived, and Ilm-NMR-P31 (Hack et al., J. Cheminf. 2023;
 BSD-3-Clause), contained in the 31P corpus. Third-party sets that may not be redistributed ship as keys plus a rebuild
