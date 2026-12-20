@@ -48,6 +48,7 @@ training config (`training/configs/c13`, `training/h1/configs`, `training/hetero
 | 1H | `curation/h1/extract_1h.py` -> `curation/h1/apply_patches_1h.py` (curation steps in `curation/h1/`), `training/h1/run_h1.sh`, `benchmarks/ol500_h1.py` |
 | heteronuclei | `curation/heteronuclei/README.md`, `training/heteronuclei/README.md`, `benchmarks/heteronuclei/` |
 | structure revisions (Fig. 6, S8) | `benchmarks/revisions/*.py` (`cases.py`: the MAE under each structure of Fig. 6) |
+| independent checks of Fig. 6 (S8.5) | `benchmarks/revisions/ml3d/` (CSP5, NMRNet, DP5q), `benchmarks/revisions/dft/` (DFT at the DP4+ level, DP4+) |
 
 GPU training is not bit-reproducible (nondeterministic kernels); the released checkpoints are the models of the paper,
 and every benchmark number is computed from their saved predictions.

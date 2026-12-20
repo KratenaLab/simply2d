@@ -1,0 +1,9 @@
+{
+  "source": "Sarotti-Lab DP4+App, PyPI dp4plus-app 2.2.3, parameters_bank/data_base_QM.xlsx, sheet 'mPW1PW91.6-31+G(d,p).PCM' (13C rows); formula from dp4_module.py (error = calc - exp; p = 1 - T_n.cdf(|(err - m)/s|); product over nuclei; Full = unscaled x scaled; normalised over candidates). Grimblat, Zanardi, Sarotti, J. Org. Chem. 2015, 80, 12526.",
+  "level": "GIAO mPW1PW91/6-31+G(d,p) PCM // B3LYP/6-31G(d)",
+  "Csp2": {"n": 5.36432, "m": -0.920103, "s": 1.74836},
+  "Csp3": {"n": 6.26933, "m": 2.90851, "s": 1.60002},
+  "Csca": {"n": 6.22741, "m": 0.0, "s": 1.55688},
+  "TMS_C_gaussian_reference": 196.609475,
+  "note": "Parameters were fitted on Gaussian calculations; here shieldings come from ORCA 7.0 (CPCM, RIJCOSX) and are referenced to TMS computed with the same ORCA protocol. The unscaled term may therefore carry a small program-specific offset; the scaled-only DP4+ is reported alongside."
+}
